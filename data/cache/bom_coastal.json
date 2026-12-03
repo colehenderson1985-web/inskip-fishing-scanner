@@ -1,37 +1,28 @@
 {
- "issued": "2026-12-03T15:00:00+10:00",
+ "issued": "2026-12-04T03:00:00+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-03T15:00:00+10:00",
-     "end": "2026-12-04T00:00:00+10:00",
-     "forecast_winds": "Easterly 10 to 15 knots decreasing to about 10 knots in the late evening.",
-     "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.",
-     "forecast_weather": "Clear."
-    },
-    {
-     "index": "1",
-     "start": "2026-12-04T00:00:00+10:00",
+     "start": "2026-12-04T03:00:00+10:00",
      "end": "2026-12-05T00:00:00+10:00",
-     "forecast_winds": "East to northeasterly 10 to 15 knots.",
+     "forecast_winds": "East to northeasterly about 10 knots.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Easterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.",
      "forecast_weather": "Mostly sunny."
     },
     {
-     "index": "2",
+     "index": "1",
      "start": "2026-12-05T00:00:00+10:00",
      "end": "2026-12-06T00:00:00+10:00",
-     "forecast_winds": "East to northeasterly below 10 knots increasing to 10 to 15 knots in the middle of the day.",
+     "forecast_winds": "Variable below 10 knots becoming northeasterly 10 to 15 knots in the middle of the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Easterly around 1 metre.",
      "forecast_weather": "Mostly sunny."
     },
     {
-     "index": "3",
+     "index": "2",
      "start": "2026-12-06T00:00:00+10:00",
      "end": "2026-12-07T00:00:00+10:00",
      "forecast_winds": "East to northeasterly about 10 knots increasing to 10 to 15 knots during the afternoon.",
@@ -47,33 +38,24 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-03T15:00:00+10:00",
-     "end": "2026-12-04T00:00:00+10:00",
-     "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots in the evening.",
-     "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.",
-     "forecast_weather": "Clear."
-    },
-    {
-     "index": "1",
-     "start": "2026-12-04T00:00:00+10:00",
+     "start": "2026-12-04T03:00:00+10:00",
      "end": "2026-12-05T00:00:00+10:00",
-     "forecast_winds": "North to northeasterly 10 to 15 knots decreasing to below 10 knots in the early morning then increasing to 10 to 15 knots in the middle of the day.",
+     "forecast_winds": "North to northeasterly below 10 knots increasing to 10 to 15 knots in the middle of the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Easterly around 1 metre.",
      "forecast_weather": "Mostly sunny."
     },
     {
-     "index": "2",
+     "index": "1",
      "start": "2026-12-05T00:00:00+10:00",
      "end": "2026-12-06T00:00:00+10:00",
-     "forecast_winds": "North to northwesterly 10 to 15 knots tending north to northeasterly in the middle of the day.",
+     "forecast_winds": "North to northwesterly 10 to 15 knots tending north to northeasterly in the early afternoon.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Mostly sunny."
+     "forecast_weather": "Sunny."
     },
     {
-     "index": "3",
+     "index": "2",
      "start": "2026-12-06T00:00:00+10:00",
      "end": "2026-12-07T00:00:00+10:00",
      "forecast_winds": "Northeasterly 10 to 15 knots.",
@@ -87,5 +69,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-03T18:15:44+10:00"
+ "fetched_at": "2026-12-04T05:30:30+10:00"
 }
