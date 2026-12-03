@@ -6,10 +6,40 @@
         <title>Park alerts for Sunshine Coast</title>
         <link>https://parks.qld.gov.au/park-alerts</link>
         <description>Changes to conditions in Queensland's national parks, marine parks and forests - Sunshine Coast.</description>
-        <pubDate>Wed, 02 Dec 2026 10:30:00 +1000</pubDate>
-        <lastBuildDate>Wed, 02 Dec 2026 10:30:00 +1000</lastBuildDate>
+        <pubDate>Thu, 03 Dec 2026 18:13:00 +1000</pubDate>
+        <lastBuildDate>Thu, 03 Dec 2026 18:13:00 +1000</lastBuildDate>
         <language>en-au</language>
         <ttl>1440</ttl>
+
+    <item>
+        <title>Planned works for Tewantin National Park/Glider track</title>
+        <description><![CDATA[Queensland Parks and Wildlife Service (QPWS) will be conducting a planned maintenance program at Tewantin National Park from 7 December 2026 to 11 December 2026 (weather permitting). Affected parks: Tewantin National Park]]></description>
+        <link>https://parks.qld.gov.au/park-alerts/27307</link>
+        <guid>https://parks.qld.gov.au/park-alerts/27307?v=1</guid>
+        <pubDate>Thu, 03 Dec 2026 16:50:15 +1000</pubDate>
+    </item>
+
+
+    <item>
+        <title>Access to Mount Allan fire tower closed</title>
+        <description><![CDATA[Maintenance works on communication equipment at the Mount Allan fire tower will be carried out on 5 December and 6 December. Access to the tower will be closed for the duration of the work. Affected parks: Conondale Range Great Walk; Conondale National Park]]></description>
+        <link>https://parks.qld.gov.au/park-alerts/27312</link>
+        <guid>https://parks.qld.gov.au/park-alerts/27312?v=1</guid>
+        <pubDate>Thu, 03 Dec 2026 15:57:37 +1000</pubDate>
+    </item>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -28,20 +58,6 @@
         <guid>https://parks.qld.gov.au/park-alerts/27192?v=2</guid>
         <pubDate>Tue, 01 Dec 2026 11:39:22 +1000</pubDate>
     </item>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -434,15 +450,6 @@
 
 
 
-
-
-    <item>
-        <title>Inskip Peninsula camping area boundary realignment and access changes following severe weather damage, combined with shoreline retrogression (update)</title>
-        <description><![CDATA[A combination of ex-Tropical Cyclone Alfred damage, storm surges, swell, and shoreline retrogression has eroded the eastern-facing beaches of Inskip Peninsula, and caused loss of sand, destabilisation of the dunes and loss of existing campground border fencing. Affected parks: Inskip Peninsula Recreation Area]]></description>
-        <link>https://parks.qld.gov.au/park-alerts/25920</link>
-        <guid>https://parks.qld.gov.au/park-alerts/25920?v=2</guid>
-        <pubDate>Tue, 02 Dec 2025 15:17:41 +1000</pubDate>
-    </item>
 
 
     </channel>

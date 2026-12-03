@@ -126,18 +126,5 @@
    "teewah"
   ],
   "source": "QPWS park alerts"
- },
- {
-  "id": "https://parks.qld.gov.au/park-alerts/25920?v=2",
-  "title": "Inskip Peninsula camping area boundary realignment and access changes following severe weather damage, combined with shoreline retrogression (update)",
-  "summary": "A combination of ex-Tropical Cyclone Alfred damage, storm surges, swell, and shoreline retrogression has eroded the eastern-facing beaches of Inskip Peninsula, and caused loss of sand, destabilisation of the dunes and loss of existing campground border fencing. Affected parks: Inskip Peninsula Recreation Area",
-  "link": "https://parks.qld.gov.au/park-alerts/25920",
-  "published": "2025-12-02T15:17:41+10:00",
-  "severity": "info",
-  "locations": [
-   "inskip_ocean",
-   "inskip_bay"
-  ],
-  "source": "QPWS park alerts"
  }
 ]
