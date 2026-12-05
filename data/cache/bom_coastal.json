@@ -1,40 +1,31 @@
 {
- "issued": "2026-12-04T21:00:00+10:00",
+ "issued": "2026-12-05T09:56:27+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-04T21:00:00+10:00",
-     "end": "2026-12-05T00:00:00+10:00",
-     "forecast_winds": "Northeasterly about 10 knots.",
+     "start": "2026-12-05T09:00:00+10:00",
+     "end": "2026-12-06T00:00:00+10:00",
+     "forecast_winds": "Variable about 10 knots becoming northeasterly 10 to 15 knots in the early afternoon.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Mostly clear."
+     "forecast_weather": "Mostly sunny."
     },
     {
      "index": "1",
-     "start": "2026-12-05T00:00:00+10:00",
-     "end": "2026-12-06T00:00:00+10:00",
-     "forecast_winds": "North to northeasterly below 10 knots tending east to northeasterly 10 to 15 knots in the morning.",
+     "start": "2026-12-06T00:00:00+10:00",
+     "end": "2026-12-07T00:00:00+10:00",
+     "forecast_winds": "East to northeasterly about 10 knots increasing to 10 to 15 knots in the middle of the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Easterly around 1 metre.",
      "forecast_weather": "Mostly sunny."
     },
     {
      "index": "2",
-     "start": "2026-12-06T00:00:00+10:00",
-     "end": "2026-12-07T00:00:00+10:00",
-     "forecast_winds": "East to northeasterly about 10 knots increasing to 10 to 15 knots in the late afternoon.",
-     "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Mostly sunny."
-    },
-    {
-     "index": "3",
      "start": "2026-12-07T00:00:00+10:00",
      "end": "2026-12-08T00:00:00+10:00",
-     "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots during the afternoon.",
+     "forecast_winds": "North to northeasterly about 10 knots increasing to 10 to 15 knots during the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
      "forecast_weather": "Mostly sunny day. The chance of a thunderstorm in the evening."
@@ -47,39 +38,30 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-04T21:00:00+10:00",
-     "end": "2026-12-05T00:00:00+10:00",
-     "forecast_winds": "Northerly 10 to 15 knots.",
-     "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "East to northeasterly below 1 metre.",
-     "forecast_weather": "Clear."
-    },
-    {
-     "index": "1",
-     "start": "2026-12-05T00:00:00+10:00",
+     "start": "2026-12-05T09:00:00+10:00",
      "end": "2026-12-06T00:00:00+10:00",
-     "forecast_winds": "North to northwesterly 10 to 15 knots turning northeasterly in the early afternoon.",
+     "forecast_winds": "Northwest to northeasterly 10 to 15 knots tending northeasterly in the late afternoon.",
      "forecast_seas": "Around 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
      "forecast_weather": "Sunny."
     },
     {
-     "index": "2",
+     "index": "1",
      "start": "2026-12-06T00:00:00+10:00",
      "end": "2026-12-07T00:00:00+10:00",
-     "forecast_winds": "Northeasterly 10 to 15 knots.",
+     "forecast_winds": "Northerly 10 to 15 knots tending northeasterly in the middle of the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly below 1 metre.",
      "forecast_weather": "Mostly sunny."
     },
     {
-     "index": "3",
+     "index": "2",
      "start": "2026-12-07T00:00:00+10:00",
      "end": "2026-12-08T00:00:00+10:00",
-     "forecast_winds": "North to northeasterly 10 to 15 knots increasing to 20 knots before tending north to northwesterly 10 to 15 knots during the day.",
-     "forecast_seas": "Around 1 metre.",
+     "forecast_winds": "Northerly 15 to 20 knots.",
+     "forecast_seas": "Around 1 metre, increasing to 1 to 1.5 metres south of Maroochydore during the evening.",
      "forecast_swell1": "East to northeasterly below 1 metre.",
-     "forecast_weather": "Sunny day. The chance of a thunderstorm in the evening."
+     "forecast_weather": "Mostly sunny day. The chance of a thunderstorm in the evening."
     }
    ],
    "warning_summary": "",
@@ -87,5 +69,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-05T01:21:36+10:00"
+ "fetched_at": "2026-12-05T10:54:50+10:00"
 }
