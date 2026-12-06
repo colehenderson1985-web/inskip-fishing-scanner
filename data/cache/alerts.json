@@ -84,20 +84,6 @@
   "source": "QPWS park alerts"
  },
  {
-  "id": "https://parks.qld.gov.au/park-alerts/25995?v=4",
-  "title": "Natural Sand Movement and access to Double Island Point (update 28 May)",
-  "summary": "Deep hole formations which may restrict access to and from Double Island Point Affected parks: Cooloola Recreation Area, Great Sandy National Park",
-  "link": "https://parks.qld.gov.au/park-alerts/25995",
-  "published": "2026-05-28T10:13:06+10:00",
-  "severity": "warning",
-  "locations": [
-   "dip_north",
-   "rainbow_to_dip",
-   "teewah"
-  ],
-  "source": "QPWS park alerts"
- },
- {
   "id": "https://parks.qld.gov.au/park-alerts/25139?v=2",
   "title": "Exposed sand cliff and dune landslide danger (update)",
   "summary": "Exposed sand cliffs and dunes along Teewah Beach, Rainbow Beach and Double Island Point are unstable and can collapse without warning. Affected parks: Cooloola Recreation Area, Great Sandy National Park",
