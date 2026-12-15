@@ -1,16 +1,16 @@
 {
- "issued": "2026-12-15T09:00:00+10:00",
+ "issued": "2026-12-15T21:00:00+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-15T09:00:00+10:00",
+     "start": "2026-12-15T21:00:00+10:00",
      "end": "2026-12-16T00:00:00+10:00",
-     "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots in the early afternoon.",
-     "forecast_seas": "Below 0.5 metres, increasing to around 1 metre during the afternoon.",
-     "forecast_swell1": "Northeasterly around 1 metre.",
-     "forecast_weather": "Mostly sunny."
+     "forecast_winds": "Northeasterly 10 to 15 knots.",
+     "forecast_seas": "Around 1 metre.",
+     "forecast_swell1": "Northeasterly below 1 metre.",
+     "forecast_weather": "Partly cloudy."
     },
     {
      "index": "1",
@@ -25,10 +25,19 @@
      "index": "2",
      "start": "2026-12-17T00:00:00+10:00",
      "end": "2026-12-18T00:00:00+10:00",
-     "forecast_winds": "Variable about 10 knots becoming east to northeasterly 10 to 15 knots during the day.",
+     "forecast_winds": "North to northeasterly about 10 knots tending east to northeasterly 10 to 15 knots in the middle of the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Northeasterly around 1 metre.",
      "forecast_weather": "Mostly sunny."
+    },
+    {
+     "index": "3",
+     "start": "2026-12-18T00:00:00+10:00",
+     "end": "2026-12-19T00:00:00+10:00",
+     "forecast_winds": "East to northeasterly below 10 knots increasing to 10 to 15 knots during the afternoon.",
+     "forecast_seas": "Below 1 metre.",
+     "forecast_swell1": "East to northeasterly below 1 metre.",
+     "forecast_weather": "Partly cloudy."
     }
    ],
    "warning_summary": "",
@@ -38,30 +47,39 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-15T09:00:00+10:00",
+     "start": "2026-12-15T21:00:00+10:00",
      "end": "2026-12-16T00:00:00+10:00",
-     "forecast_winds": "North to northeasterly about 10 knots increasing to 15 to 20 knots in the middle of the day.",
-     "forecast_seas": "Below 1 metre, increasing to 1 to 1.5 metres by early evening.",
-     "forecast_swell1": "Northeasterly below 1 metre.",
-     "forecast_weather": "Sunny."
+     "forecast_winds": "Northerly 15 to 20 knots.",
+     "forecast_seas": "Around 1 metre, increasing to 1 to 1.5 metres offshore south of Maroochydore.",
+     "forecast_swell1": "East to northeasterly below 1 metre.",
+     "forecast_weather": "Mostly clear."
     },
     {
      "index": "1",
      "start": "2026-12-16T00:00:00+10:00",
      "end": "2026-12-17T00:00:00+10:00",
-     "forecast_winds": "North to northeasterly 10 to 15 knots, reaching up to 20 knots offshore south of Maroochydore early in the morning.",
+     "forecast_winds": "Northerly 10 to 15 knots, reaching up to 20 knots offshore south of Maroochydore early in the morning.",
      "forecast_seas": "Around 1 metre.",
      "forecast_swell1": "Northeasterly around 1 metre.",
-     "forecast_weather": "Mostly sunny day. The chance of a thunderstorm south of Maroochydore in the evening."
+     "forecast_weather": "Mostly sunny day. The chance of a thunderstorm in the evening."
     },
     {
      "index": "2",
      "start": "2026-12-17T00:00:00+10:00",
      "end": "2026-12-18T00:00:00+10:00",
-     "forecast_winds": "North to northwesterly below 10 knots becoming northeasterly during the day.",
+     "forecast_winds": "Variable about 10 knots.",
      "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Northeasterly around 1 metre.",
+     "forecast_swell1": "Northeasterly below 1 metre.",
      "forecast_weather": "Mostly sunny."
+    },
+    {
+     "index": "3",
+     "start": "2026-12-18T00:00:00+10:00",
+     "end": "2026-12-19T00:00:00+10:00",
+     "forecast_winds": "North to northwesterly below 10 knots tending northeasterly 10 to 15 knots during the day then decreasing to about 10 knots during the evening.",
+     "forecast_seas": "Below 1 metre.",
+     "forecast_swell1": "East to northeasterly below 1 metre.",
+     "forecast_weather": "Partly cloudy."
     }
    ],
    "warning_summary": "",
@@ -69,5 +87,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-15T12:42:34+10:00"
+ "fetched_at": "2026-12-15T23:52:46+10:00"
 }
