@@ -1,13 +1,13 @@
 {
- "issued": "2026-12-17T03:00:00+10:00",
+ "issued": "2026-12-17T09:55:32+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-17T03:00:00+10:00",
+     "start": "2026-12-17T09:00:00+10:00",
      "end": "2026-12-18T00:00:00+10:00",
-     "forecast_winds": "Variable below 10 knots becoming easterly 10 to 15 knots in the middle of the day then tending northeasterly in the late afternoon.",
+     "forecast_winds": "East to northeasterly below 10 knots increasing to 10 to 15 knots in the middle of the day.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Northeasterly around 1 metre.",
      "forecast_weather": "Mostly sunny."
@@ -38,9 +38,9 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-17T03:00:00+10:00",
+     "start": "2026-12-17T09:00:00+10:00",
      "end": "2026-12-18T00:00:00+10:00",
-     "forecast_winds": "North to northwesterly about 10 knots tending northeasterly 10 to 15 knots in the early afternoon then tending northerly in the late evening.",
+     "forecast_winds": "Variable about 10 knots becoming northeasterly 10 to 15 knots in the early afternoon then tending northerly in the late evening.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Northeasterly below 1 metre.",
      "forecast_weather": "Mostly sunny."
@@ -69,5 +69,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-17T03:35:13+10:00"
+ "fetched_at": "2026-12-17T10:01:31+10:00"
 }
