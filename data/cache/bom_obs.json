@@ -3,6 +3,339 @@
  "name": "Double Island Point",
  "obs": [
   {
+   "t": "20261224000000",
+   "wind_dir": "SSW",
+   "wind_kn": 2.2,
+   "gust_kn": 3.8,
+   "pressure_hpa": 1009.3,
+   "temp_c": 24.0,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223233000",
+   "wind_dir": "SE",
+   "wind_kn": 2.2,
+   "gust_kn": 4.9,
+   "pressure_hpa": 1009.6,
+   "temp_c": 23.9,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223230000",
+   "wind_dir": "ESE",
+   "wind_kn": 1.1,
+   "gust_kn": 3.2,
+   "pressure_hpa": 1009.9,
+   "temp_c": 23.8,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223223000",
+   "wind_dir": "CALM",
+   "wind_kn": 0.0,
+   "gust_kn": 3.2,
+   "pressure_hpa": 1010.1,
+   "temp_c": 23.7,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223220000",
+   "wind_dir": "NNE",
+   "wind_kn": 8.1,
+   "gust_kn": 10.8,
+   "pressure_hpa": 1009.6,
+   "temp_c": 23.5,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223213000",
+   "wind_dir": "NNE",
+   "wind_kn": 7.0,
+   "gust_kn": 9.2,
+   "pressure_hpa": 1010.0,
+   "temp_c": 23.3,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223210000",
+   "wind_dir": "N",
+   "wind_kn": 7.0,
+   "gust_kn": 9.2,
+   "pressure_hpa": 1010.2,
+   "temp_c": 23.0,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223203000",
+   "wind_dir": "N",
+   "wind_kn": 3.2,
+   "gust_kn": 4.9,
+   "pressure_hpa": 1010.2,
+   "temp_c": 22.3,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223200000",
+   "wind_dir": "W",
+   "wind_kn": 3.8,
+   "gust_kn": 5.9,
+   "pressure_hpa": 1010.4,
+   "temp_c": 22.2,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223193000",
+   "wind_dir": "WSW",
+   "wind_kn": 7.0,
+   "gust_kn": 10.3,
+   "pressure_hpa": 1010.4,
+   "temp_c": 22.2,
+   "rain_mm": "15.0"
+  },
+  {
+   "t": "20261223190000",
+   "wind_dir": "WNW",
+   "wind_kn": 10.8,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1010.5,
+   "temp_c": 22.3,
+   "rain_mm": "12.8"
+  },
+  {
+   "t": "20261223183000",
+   "wind_dir": "NNW",
+   "wind_kn": 7.0,
+   "gust_kn": 15.1,
+   "pressure_hpa": 1010.4,
+   "temp_c": 22.1,
+   "rain_mm": "10.8"
+  },
+  {
+   "t": "20261223181600",
+   "wind_dir": "NNW",
+   "wind_kn": 18.9,
+   "gust_kn": 25.9,
+   "pressure_hpa": 1010.2,
+   "temp_c": 22.5,
+   "rain_mm": "7.8"
+  },
+  {
+   "t": "20261223180100",
+   "wind_dir": "NNW",
+   "wind_kn": 15.1,
+   "gust_kn": 25.9,
+   "pressure_hpa": 1009.6,
+   "temp_c": 22.9,
+   "rain_mm": "2.6"
+  },
+  {
+   "t": "20261223180000",
+   "wind_dir": "NNW",
+   "wind_kn": 14.0,
+   "gust_kn": 25.9,
+   "pressure_hpa": 1009.6,
+   "temp_c": 22.9,
+   "rain_mm": "2.6"
+  },
+  {
+   "t": "20261223173000",
+   "wind_dir": "NE",
+   "wind_kn": 9.2,
+   "gust_kn": 14.0,
+   "pressure_hpa": 1009.4,
+   "temp_c": 24.9,
+   "rain_mm": "2.2"
+  },
+  {
+   "t": "20261223170000",
+   "wind_dir": "NNE",
+   "wind_kn": 10.3,
+   "gust_kn": 15.1,
+   "pressure_hpa": 1009.2,
+   "temp_c": 24.7,
+   "rain_mm": "1.4"
+  },
+  {
+   "t": "20261223163000",
+   "wind_dir": "NNE",
+   "wind_kn": 11.9,
+   "gust_kn": 16.2,
+   "pressure_hpa": 1009.4,
+   "temp_c": 24.6,
+   "rain_mm": "1.4"
+  },
+  {
+   "t": "20261223161000",
+   "wind_dir": "NNE",
+   "wind_kn": 10.8,
+   "gust_kn": 17.8,
+   "pressure_hpa": 1009.4,
+   "temp_c": 24.1,
+   "rain_mm": "1.4"
+  },
+  {
+   "t": "20261223160100",
+   "wind_dir": "NNE",
+   "wind_kn": 14.0,
+   "gust_kn": 24.8,
+   "pressure_hpa": 1009.3,
+   "temp_c": 24.1,
+   "rain_mm": "1.4"
+  },
+  {
+   "t": "20261223160000",
+   "wind_dir": "NNE",
+   "wind_kn": 15.1,
+   "gust_kn": 24.8,
+   "pressure_hpa": 1009.3,
+   "temp_c": 24.1,
+   "rain_mm": "1.4"
+  },
+  {
+   "t": "20261223155300",
+   "wind_dir": "NNE",
+   "wind_kn": 17.3,
+   "gust_kn": 30.2,
+   "pressure_hpa": 1009.3,
+   "temp_c": 24.4,
+   "rain_mm": "0.4"
+  },
+  {
+   "t": "20261223155100",
+   "wind_dir": "NE",
+   "wind_kn": 16.2,
+   "gust_kn": 30.2,
+   "pressure_hpa": 1009.2,
+   "temp_c": 24.5,
+   "rain_mm": "0.4"
+  },
+  {
+   "t": "20261223153000",
+   "wind_dir": "NE",
+   "wind_kn": 11.9,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1009.6,
+   "temp_c": 25.9,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223150000",
+   "wind_dir": "NE",
+   "wind_kn": 11.9,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1009.8,
+   "temp_c": 25.9,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223143000",
+   "wind_dir": "ENE",
+   "wind_kn": 14.0,
+   "gust_kn": 20.0,
+   "pressure_hpa": 1010.2,
+   "temp_c": 25.6,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223140000",
+   "wind_dir": "NE",
+   "wind_kn": 13.0,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1010.5,
+   "temp_c": 26.9,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223133000",
+   "wind_dir": "ENE",
+   "wind_kn": 14.0,
+   "gust_kn": 17.8,
+   "pressure_hpa": 1010.9,
+   "temp_c": 27.6,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223130000",
+   "wind_dir": "NE",
+   "wind_kn": 13.0,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1011.3,
+   "temp_c": 27.5,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223123000",
+   "wind_dir": "NE",
+   "wind_kn": 10.8,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1012.0,
+   "temp_c": 26.9,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223120000",
+   "wind_dir": "NE",
+   "wind_kn": 11.9,
+   "gust_kn": 17.3,
+   "pressure_hpa": 1012.4,
+   "temp_c": 28.1,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223113000",
+   "wind_dir": "NE",
+   "wind_kn": 13.0,
+   "gust_kn": 17.8,
+   "pressure_hpa": 1012.6,
+   "temp_c": 28.0,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223110000",
+   "wind_dir": "NE",
+   "wind_kn": 11.9,
+   "gust_kn": 18.9,
+   "pressure_hpa": 1013.2,
+   "temp_c": 27.3,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223103000",
+   "wind_dir": "NE",
+   "wind_kn": 11.9,
+   "gust_kn": 16.2,
+   "pressure_hpa": 1013.4,
+   "temp_c": 29.0,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223100000",
+   "wind_dir": "NE",
+   "wind_kn": 11.9,
+   "gust_kn": 16.2,
+   "pressure_hpa": 1013.6,
+   "temp_c": 28.9,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223093000",
+   "wind_dir": "NE",
+   "wind_kn": 10.8,
+   "gust_kn": 16.2,
+   "pressure_hpa": 1013.7,
+   "temp_c": 28.2,
+   "rain_mm": "0.0"
+  },
+  {
+   "t": "20261223090000",
+   "wind_dir": "NE",
+   "wind_kn": 14.0,
+   "gust_kn": 18.9,
+   "pressure_hpa": 1013.9,
+   "temp_c": 28.4,
+   "rain_mm": "43.0"
+  },
+  {
    "t": "20261223083000",
    "wind_dir": "ENE",
    "wind_kn": 14.0,
@@ -316,340 +649,7 @@
    "pressure_hpa": 1014.4,
    "temp_c": 23.4,
    "rain_mm": "12.2"
-  },
-  {
-   "t": "20261222170000",
-   "wind_dir": "E",
-   "wind_kn": 16.2,
-   "gust_kn": 18.9,
-   "pressure_hpa": 1014.6,
-   "temp_c": 23.3,
-   "rain_mm": "11.4"
-  },
-  {
-   "t": "20261222163000",
-   "wind_dir": "E",
-   "wind_kn": 16.2,
-   "gust_kn": 18.9,
-   "pressure_hpa": 1014.6,
-   "temp_c": 23.6,
-   "rain_mm": "10.4"
-  },
-  {
-   "t": "20261222160000",
-   "wind_dir": "E",
-   "wind_kn": 17.8,
-   "gust_kn": 21.1,
-   "pressure_hpa": 1014.4,
-   "temp_c": 23.4,
-   "rain_mm": "9.8"
-  },
-  {
-   "t": "20261222153000",
-   "wind_dir": "E",
-   "wind_kn": 20.0,
-   "gust_kn": 23.2,
-   "pressure_hpa": 1014.4,
-   "temp_c": 23.3,
-   "rain_mm": "9.2"
-  },
-  {
-   "t": "20261222150000",
-   "wind_dir": "E",
-   "wind_kn": 22.1,
-   "gust_kn": 24.8,
-   "pressure_hpa": 1014.4,
-   "temp_c": 23.3,
-   "rain_mm": "8.2"
-  },
-  {
-   "t": "20261222143000",
-   "wind_dir": "ENE",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1014.4,
-   "temp_c": 23.5,
-   "rain_mm": "7.2"
-  },
-  {
-   "t": "20261222140000",
-   "wind_dir": "ENE",
-   "wind_kn": 18.9,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1014.4,
-   "temp_c": 23.5,
-   "rain_mm": "6.6"
-  },
-  {
-   "t": "20261222133000",
-   "wind_dir": "ENE",
-   "wind_kn": 20.0,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1014.8,
-   "temp_c": 24.0,
-   "rain_mm": "5.8"
-  },
-  {
-   "t": "20261222130000",
-   "wind_dir": "ENE",
-   "wind_kn": 18.9,
-   "gust_kn": 23.2,
-   "pressure_hpa": 1015.0,
-   "temp_c": 24.4,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222123000",
-   "wind_dir": "E",
-   "wind_kn": 18.9,
-   "gust_kn": 21.1,
-   "pressure_hpa": 1014.8,
-   "temp_c": 25.1,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222120000",
-   "wind_dir": "ENE",
-   "wind_kn": 20.0,
-   "gust_kn": 24.8,
-   "pressure_hpa": 1015.1,
-   "temp_c": 24.5,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222113000",
-   "wind_dir": "E",
-   "wind_kn": 22.1,
-   "gust_kn": 27.0,
-   "pressure_hpa": 1015.5,
-   "temp_c": 24.1,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222110000",
-   "wind_dir": "E",
-   "wind_kn": 23.2,
-   "gust_kn": 27.0,
-   "pressure_hpa": 1015.9,
-   "temp_c": 24.0,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222103000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1015.7,
-   "temp_c": 23.2,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222100000",
-   "wind_dir": "E",
-   "wind_kn": 20.0,
-   "gust_kn": 23.2,
-   "pressure_hpa": 1016.0,
-   "temp_c": 22.8,
-   "rain_mm": "5.2"
-  },
-  {
-   "t": "20261222093800",
-   "wind_dir": "ENE",
-   "wind_kn": 20.0,
-   "gust_kn": 28.1,
-   "pressure_hpa": 1016.0,
-   "temp_c": 22.6,
-   "rain_mm": "3.8"
-  },
-  {
-   "t": "20261222093000",
-   "wind_dir": "NE",
-   "wind_kn": 15.1,
-   "gust_kn": 22.1,
-   "pressure_hpa": 1016.0,
-   "temp_c": 23.3,
-   "rain_mm": "3.2"
-  },
-  {
-   "t": "20261222092800",
-   "wind_dir": "NE",
-   "wind_kn": 15.1,
-   "gust_kn": 24.8,
-   "pressure_hpa": 1016.0,
-   "temp_c": 23.3,
-   "rain_mm": "3.0"
-  },
-  {
-   "t": "20261222091300",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 24.8,
-   "pressure_hpa": 1015.8,
-   "temp_c": 24.1,
-   "rain_mm": "0.0"
-  },
-  {
-   "t": "20261222090000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1015.8,
-   "temp_c": 24.6,
-   "rain_mm": "42.2"
-  },
-  {
-   "t": "20261222083000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 25.9,
-   "pressure_hpa": 1015.8,
-   "temp_c": 24.8,
-   "rain_mm": "42.0"
-  },
-  {
-   "t": "20261222080000",
-   "wind_dir": "E",
-   "wind_kn": 18.9,
-   "gust_kn": 22.1,
-   "pressure_hpa": 1016.0,
-   "temp_c": 25.1,
-   "rain_mm": "42.0"
-  },
-  {
-   "t": "20261222073000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1015.7,
-   "temp_c": 24.9,
-   "rain_mm": "42.0"
-  },
-  {
-   "t": "20261222070000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1015.4,
-   "temp_c": 24.7,
-   "rain_mm": "42.0"
-  },
-  {
-   "t": "20261222063000",
-   "wind_dir": "E",
-   "wind_kn": 20.0,
-   "gust_kn": 23.2,
-   "pressure_hpa": 1015.2,
-   "temp_c": 24.4,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222060000",
-   "wind_dir": "E",
-   "wind_kn": 20.0,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1015.0,
-   "temp_c": 24.3,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222053000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1014.5,
-   "temp_c": 24.1,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222050000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 24.8,
-   "pressure_hpa": 1014.2,
-   "temp_c": 24.0,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222043000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1014.0,
-   "temp_c": 24.0,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222040000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.2,
-   "pressure_hpa": 1013.7,
-   "temp_c": 24.0,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222033000",
-   "wind_dir": "E",
-   "wind_kn": 21.1,
-   "gust_kn": 23.8,
-   "pressure_hpa": 1013.9,
-   "temp_c": 23.9,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222030000",
-   "wind_dir": "E",
-   "wind_kn": 17.8,
-   "gust_kn": 21.1,
-   "pressure_hpa": 1013.9,
-   "temp_c": 24.0,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222023000",
-   "wind_dir": "E",
-   "wind_kn": 18.9,
-   "gust_kn": 22.1,
-   "pressure_hpa": 1013.6,
-   "temp_c": 23.9,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222020000",
-   "wind_dir": "E",
-   "wind_kn": 18.9,
-   "gust_kn": 23.2,
-   "pressure_hpa": 1013.7,
-   "temp_c": 23.8,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222013000",
-   "wind_dir": "ENE",
-   "wind_kn": 22.1,
-   "gust_kn": 24.8,
-   "pressure_hpa": 1014.0,
-   "temp_c": 23.8,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222010000",
-   "wind_dir": "E",
-   "wind_kn": 22.1,
-   "gust_kn": 25.9,
-   "pressure_hpa": 1014.2,
-   "temp_c": 23.4,
-   "rain_mm": "41.8"
-  },
-  {
-   "t": "20261222003000",
-   "wind_dir": "E",
-   "wind_kn": 17.3,
-   "gust_kn": 18.9,
-   "pressure_hpa": 1014.5,
-   "temp_c": 23.3,
-   "rain_mm": "41.8"
   }
  ],
- "fetched_at": "2026-12-23T09:01:21+10:00"
+ "fetched_at": "2026-12-24T00:20:44+10:00"
 }
