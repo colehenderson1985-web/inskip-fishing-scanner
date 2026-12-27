@@ -1,37 +1,28 @@
 {
- "issued": "2026-12-27T23:27:06+10:00",
+ "issued": "2026-12-28T05:13:47+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-27T21:00:00+10:00",
-     "end": "2026-12-28T00:00:00+10:00",
-     "forecast_winds": "Northeasterly 10 to 15 knots.",
+     "start": "2026-12-28T03:00:00+10:00",
+     "end": "2026-12-29T00:00:00+10:00",
+     "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots in the late afternoon.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Partly cloudy."
+     "forecast_weather": "Partly cloudy. 70% chance of showers. The chance of a thunderstorm during this afternoon and evening."
     },
     {
      "index": "1",
-     "start": "2026-12-28T00:00:00+10:00",
-     "end": "2026-12-29T00:00:00+10:00",
-     "forecast_winds": "Northeasterly 10 to 15 knots.",
-     "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. 70% chance of showers. The chance of a thunderstorm."
-    },
-    {
-     "index": "2",
      "start": "2026-12-29T00:00:00+10:00",
      "end": "2026-12-30T00:00:00+10:00",
      "forecast_winds": "Northeasterly 10 to 15 knots.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "The chance of a thunderstorm in the early morning. Mostly sunny day."
+     "forecast_weather": "The chance of a thunderstorm in the early morning. Mostly sunny afternoon."
     },
     {
-     "index": "3",
+     "index": "2",
      "start": "2026-12-30T00:00:00+10:00",
      "end": "2026-12-31T00:00:00+10:00",
      "forecast_winds": "Northerly about 10 knots increasing to 15 to 20 knots during the day.",
@@ -47,33 +38,24 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-27T21:00:00+10:00",
-     "end": "2026-12-28T00:00:00+10:00",
-     "forecast_winds": "East to northeasterly 10 to 15 knots.",
+     "start": "2026-12-28T03:00:00+10:00",
+     "end": "2026-12-29T00:00:00+10:00",
+     "forecast_winds": "North to northeasterly about 10 knots increasing to 10 to 15 knots in the early afternoon.",
      "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Partly cloudy."
+     "forecast_swell1": "East to northeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.",
+     "forecast_weather": "Partly cloudy. 50% chance of showers. The chance of a thunderstorm during this afternoon and evening."
     },
     {
      "index": "1",
-     "start": "2026-12-28T00:00:00+10:00",
-     "end": "2026-12-29T00:00:00+10:00",
-     "forecast_winds": "North to northeasterly 10 to 15 knots becoming variable below 10 knots in the morning then becoming northeasterly 10 to 15 knots in the early afternoon.",
-     "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "East to northeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.",
-     "forecast_weather": "Partly cloudy. 50% chance of showers. The chance of a thunderstorm."
-    },
-    {
-     "index": "2",
      "start": "2026-12-29T00:00:00+10:00",
      "end": "2026-12-30T00:00:00+10:00",
      "forecast_winds": "North to northeasterly about 10 knots increasing to 10 to 15 knots in the early afternoon.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "The chance of a thunderstorm in the early morning. Mostly sunny day."
+     "forecast_weather": "The chance of a thunderstorm in the early morning. Mostly sunny afternoon."
     },
     {
-     "index": "3",
+     "index": "2",
      "start": "2026-12-30T00:00:00+10:00",
      "end": "2026-12-31T00:00:00+10:00",
      "forecast_winds": "Northerly 15 to 20 knots.",
@@ -87,5 +69,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-27T23:58:17+10:00"
+ "fetched_at": "2026-12-28T08:12:49+10:00"
 }
