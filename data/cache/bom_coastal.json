@@ -1,34 +1,43 @@
 {
- "issued": "2026-12-27T05:17:05+10:00",
+ "issued": "2026-12-27T23:27:06+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-27T03:00:00+10:00",
+     "start": "2026-12-27T21:00:00+10:00",
      "end": "2026-12-28T00:00:00+10:00",
-     "forecast_winds": "East to southeasterly 10 to 15 knots turning northeasterly in the late afternoon.",
+     "forecast_winds": "Northeasterly 10 to 15 knots.",
      "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. 50% chance of showers. The chance of a thunderstorm this evening."
+     "forecast_swell1": "East to northeasterly around 1 metre.",
+     "forecast_weather": "Partly cloudy."
     },
     {
      "index": "1",
      "start": "2026-12-28T00:00:00+10:00",
      "end": "2026-12-29T00:00:00+10:00",
-     "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots in the late afternoon.",
-     "forecast_seas": "Around 1 metre.",
+     "forecast_winds": "Northeasterly 10 to 15 knots.",
+     "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. 60% chance of showers. The chance of a thunderstorm in the afternoon and evening."
+     "forecast_weather": "Partly cloudy. 70% chance of showers. The chance of a thunderstorm."
     },
     {
      "index": "2",
      "start": "2026-12-29T00:00:00+10:00",
      "end": "2026-12-30T00:00:00+10:00",
-     "forecast_winds": "East to northeasterly 10 to 15 knots.",
+     "forecast_winds": "Northeasterly 10 to 15 knots.",
      "forecast_seas": "Below 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. The chance of a thunderstorm in the morning and afternoon."
+     "forecast_swell1": "East to northeasterly around 1 metre.",
+     "forecast_weather": "The chance of a thunderstorm in the early morning. Mostly sunny day."
+    },
+    {
+     "index": "3",
+     "start": "2026-12-30T00:00:00+10:00",
+     "end": "2026-12-31T00:00:00+10:00",
+     "forecast_winds": "Northerly about 10 knots increasing to 15 to 20 knots during the day.",
+     "forecast_seas": "Around 1 metre, increasing to 1 to 1.5 metres inshore during the evening.",
+     "forecast_swell1": "Easterly below 1 metre.",
+     "forecast_weather": "Mostly sunny."
     }
    ],
    "warning_summary": "",
@@ -38,30 +47,39 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-27T03:00:00+10:00",
+     "start": "2026-12-27T21:00:00+10:00",
      "end": "2026-12-28T00:00:00+10:00",
-     "forecast_winds": "Variable below 10 knots becoming easterly 10 to 15 knots in the morning then tending northeasterly in the late evening.",
+     "forecast_winds": "East to northeasterly 10 to 15 knots.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. 50% chance of showers."
+     "forecast_weather": "Partly cloudy."
     },
     {
      "index": "1",
      "start": "2026-12-28T00:00:00+10:00",
      "end": "2026-12-29T00:00:00+10:00",
-     "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots before dawn.",
-     "forecast_seas": "Around 1 metre.",
-     "forecast_swell1": "Easterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. 50% chance of showers. The chance of a thunderstorm in the morning and afternoon."
+     "forecast_winds": "North to northeasterly 10 to 15 knots becoming variable below 10 knots in the morning then becoming northeasterly 10 to 15 knots in the early afternoon.",
+     "forecast_seas": "Below 1 metre.",
+     "forecast_swell1": "East to northeasterly around 1 metre inshore, increasing to 1 to 1.5 metres offshore.",
+     "forecast_weather": "Partly cloudy. 50% chance of showers. The chance of a thunderstorm."
     },
     {
      "index": "2",
      "start": "2026-12-29T00:00:00+10:00",
      "end": "2026-12-30T00:00:00+10:00",
-     "forecast_winds": "Northeasterly 10 to 15 knots.",
+     "forecast_winds": "North to northeasterly about 10 knots increasing to 10 to 15 knots in the early afternoon.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Mostly sunny. The chance of a thunderstorm in the afternoon."
+     "forecast_weather": "The chance of a thunderstorm in the early morning. Mostly sunny day."
+    },
+    {
+     "index": "3",
+     "start": "2026-12-30T00:00:00+10:00",
+     "end": "2026-12-31T00:00:00+10:00",
+     "forecast_winds": "Northerly 15 to 20 knots.",
+     "forecast_seas": "Below 1 metre, increasing to 1 to 1.5 metres during the afternoon or evening.",
+     "forecast_swell1": "East to northeasterly below 1 metre.",
+     "forecast_weather": "Sunny."
     }
    ],
    "warning_summary": "",
@@ -69,5 +87,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-27T07:46:11+10:00"
+ "fetched_at": "2026-12-27T23:58:17+10:00"
 }
