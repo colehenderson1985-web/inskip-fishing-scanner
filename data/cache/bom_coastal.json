@@ -1,16 +1,16 @@
 {
- "issued": "2026-12-29T03:00:00+10:00",
+ "issued": "2026-12-29T10:19:25+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-29T03:00:00+10:00",
+     "start": "2026-12-29T09:53:32+10:00",
      "end": "2026-12-30T00:00:00+10:00",
      "forecast_winds": "Northeasterly about 10 knots increasing to 10 to 15 knots in the early afternoon.",
      "forecast_seas": "Below 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Partly cloudy."
+     "forecast_weather": "The chance of a thunderstorm in the late morning. Mostly sunny afternoon."
     },
     {
      "index": "1",
@@ -38,12 +38,12 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-29T03:00:00+10:00",
+     "start": "2026-12-29T09:53:32+10:00",
      "end": "2026-12-30T00:00:00+10:00",
      "forecast_winds": "North to northeasterly about 10 knots increasing to 10 to 15 knots in the early afternoon.",
      "forecast_seas": "Around 1 metre.",
      "forecast_swell1": "East to northeasterly around 1 metre.",
-     "forecast_weather": "Partly cloudy. The chance of a thunderstorm inshore during this afternoon and evening."
+     "forecast_weather": "Partly cloudy. The chance of a thunderstorm from the late morning."
     },
     {
      "index": "1",
@@ -52,7 +52,7 @@
      "forecast_winds": "Northerly 15 to 20 knots.",
      "forecast_seas": "Around 1 metre, increasing to 1 to 1.5 metres during the afternoon.",
      "forecast_swell1": "East to northeasterly below 1 metre.",
-     "forecast_weather": "Sunny day. The chance of a thunderstorm south of Maroochydore at night."
+     "forecast_weather": "Sunny day. The chance of a thunderstorm south of Maroochydore in the evening."
     },
     {
      "index": "2",
@@ -69,5 +69,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-29T03:15:33+10:00"
+ "fetched_at": "2026-12-29T11:50:28+10:00"
 }
