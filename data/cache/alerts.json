@@ -1,21 +1,5 @@
 [
  {
-  "id": "https://parks.qld.gov.au/park-alerts/27383?v=1",
-  "title": "Christmas holiday period - Very large high tides",
-  "summary": "Exposed beaches in Great Sandy National Park are expecting very large high tides over the coming Christmas holiday period (23-29 December 2026) with some sections of beach impassable. Affected parks: Inskip Peninsula Recreation Area; K'gari, Great Sandy National Park; Cooloola Recreation Area, Great Sandy National Park",
-  "link": "https://parks.qld.gov.au/park-alerts/27383",
-  "published": "2026-12-24T11:10:11+10:00",
-  "severity": "closure",
-  "locations": [
-   "inskip_ocean",
-   "inskip_bay",
-   "rainbow_to_dip",
-   "dip_north",
-   "teewah"
-  ],
-  "source": "QPWS park alerts"
- },
- {
   "id": "https://parks.qld.gov.au/park-alerts/26960?v=3",
   "title": "Inskip hazardous trees and campground maintenance - Temporary closures (update 23 Dec)",
   "summary": "Planned site rehabilitation, maintenance and hazardous tree works in the Inskip Peninsula Recreation Area will commence Monday 26th 2026 October until Friday 12th March 2027. Affected parks: Inskip Peninsula Recreation Area",
@@ -25,20 +9,6 @@
   "locations": [
    "inskip_ocean",
    "inskip_bay"
-  ],
-  "source": "QPWS park alerts"
- },
- {
-  "id": "https://parks.qld.gov.au/park-alerts/27370?v=1",
-  "title": "Upper Noosa River CLOSED due to flooding",
-  "summary": "Recent heavy rain is causing flooding to occur in the Upper Noosa River. Travel on water upstream of Fig Tree Point is unsafe due to the large volume of fast flowing water and hazards caused by submerged objects in the “The Narrows” section of the Noosa River. Affected parks: Cooloola (Noosa River) Resources Reserve; Cooloola Recreation Area, Great Sandy National Park",
-  "link": "https://parks.qld.gov.au/park-alerts/27370",
-  "published": "2026-12-22T09:07:33+10:00",
-  "severity": "warning",
-  "locations": [
-   "rainbow_to_dip",
-   "dip_north",
-   "teewah"
   ],
   "source": "QPWS park alerts"
  },
