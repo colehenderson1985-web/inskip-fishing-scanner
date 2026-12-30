@@ -1,5 +1,19 @@
 [
  {
+  "id": "https://parks.qld.gov.au/park-alerts/27385?v=1",
+  "title": "Upper Noosa River Camp site 5 - Closed",
+  "summary": "Hazardous tree assessment and removal Affected parks: Cooloola Recreation Area, Great Sandy National Park",
+  "link": "https://parks.qld.gov.au/park-alerts/27385",
+  "published": "2026-12-30T12:59:32+10:00",
+  "severity": "warning",
+  "locations": [
+   "rainbow_to_dip",
+   "dip_north",
+   "teewah"
+  ],
+  "source": "QPWS park alerts"
+ },
+ {
   "id": "https://parks.qld.gov.au/park-alerts/26960?v=3",
   "title": "Inskip hazardous trees and campground maintenance - Temporary closures (update 23 Dec)",
   "summary": "Planned site rehabilitation, maintenance and hazardous tree works in the Inskip Peninsula Recreation Area will commence Monday 26th 2026 October until Friday 12th March 2027. Affected parks: Inskip Peninsula Recreation Area",
