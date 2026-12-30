@@ -1,20 +1,11 @@
 {
- "issued": "2026-12-30T21:10:48+10:00",
+ "issued": "2026-12-31T09:00:00+10:00",
  "areas": {
   "K'gari Coast: Sandy Cape to Double Island Point": {
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-30T21:00:00+10:00",
-     "end": "2026-12-31T00:00:00+10:00",
-     "forecast_winds": "Northerly 15 to 20 knots.",
-     "forecast_seas": "Around 1 metre, increasing to 1 to 1.5 metres offshore.",
-     "forecast_swell1": "Below 0.5 metres.",
-     "forecast_weather": "Mostly clear."
-    },
-    {
-     "index": "1",
-     "start": "2026-12-31T00:00:00+10:00",
+     "start": "2026-12-31T09:00:00+10:00",
      "end": "2027-01-01T00:00:00+10:00",
      "forecast_winds": "Northerly 15 to 20 knots.",
      "forecast_seas": "Around 1 metre, increasing to 1 to 1.5 metres offshore during the afternoon.",
@@ -22,19 +13,19 @@
      "forecast_weather": "Mostly sunny day. The chance of a thunderstorm at night."
     },
     {
-     "index": "2",
+     "index": "1",
      "start": "2027-01-01T00:00:00+10:00",
      "end": "2027-01-02T00:00:00+10:00",
-     "forecast_winds": "Northerly 15 to 20 knots tending northwesterly in the early morning then shifting southeasterly 15 to 25 knots in the late afternoon.",
-     "forecast_seas": "1 to 1.5 metres, decreasing to 1 metre during the morning, then increasing to 1 to 2 metres later in the evening.",
+     "forecast_winds": "Northerly 15 to 20 knots tending northwesterly before dawn then shifting southeasterly in the afternoon.",
+     "forecast_seas": "1 to 1.5 metres, decreasing to 1 metre around midday, then increasing to 1 to 1.5 metres later in the evening.",
      "forecast_swell1": "Easterly below 1 metre.",
-     "forecast_weather": "Partly cloudy. 90% chance of showers. The chance of a thunderstorm in the late afternoon and evening."
+     "forecast_weather": "Partly cloudy. 80% chance of showers. The chance of a thunderstorm."
     },
     {
-     "index": "3",
+     "index": "2",
      "start": "2027-01-02T00:00:00+10:00",
      "end": "2027-01-03T00:00:00+10:00",
-     "forecast_winds": "Southeasterly 20 to 25 knots.",
+     "forecast_winds": "Southeasterly 15 to 25 knots.",
      "forecast_seas": "1.5 to 2 metres.",
      "forecast_swell1": "South to southeasterly around 1 metre, increasing to 1 to 1.5 metres during the morning.",
      "forecast_swell2": "Northeast to southeasterly below 1 metre inshore, increasing to 1 to 1.5 metres offshore during the evening.",
@@ -48,37 +39,28 @@
    "periods": [
     {
      "index": "0",
-     "start": "2026-12-30T21:00:00+10:00",
-     "end": "2026-12-31T00:00:00+10:00",
-     "forecast_winds": "Northerly 15 to 20 knots.",
-     "forecast_seas": "1.5 metres.",
-     "forecast_swell1": "Easterly below 1 metre.",
-     "forecast_weather": "Mostly clear. The chance of a thunderstorm."
-    },
-    {
-     "index": "1",
-     "start": "2026-12-31T00:00:00+10:00",
+     "start": "2026-12-31T09:00:00+10:00",
      "end": "2027-01-01T00:00:00+10:00",
      "forecast_winds": "Northerly 15 to 20 knots, reaching up to 25 knots offshore during the afternoon and evening.",
      "forecast_seas": "1 to 1.5 metres, increasing to 1.5 to 2 metres during the afternoon.",
      "forecast_swell1": "Easterly below 1 metre.",
-     "forecast_weather": "Mostly sunny. 50% chance of showers. The chance of a thunderstorm in the late afternoon and evening."
+     "forecast_weather": "Sunny day. 50% chance of showers in the evening. The chance of a thunderstorm in the late afternoon and evening."
+    },
+    {
+     "index": "1",
+     "start": "2027-01-01T00:00:00+10:00",
+     "end": "2027-01-02T00:00:00+10:00",
+     "forecast_winds": "Northerly 15 to 20 knots tending northwesterly before dawn then shifting southeasterly 15 to 25 knots in the middle of the day. Winds reaching up to 30 knots offshore south of Maroochydore in the late afternoon.",
+     "forecast_seas": "1 to 1.5 metres, decreasing to 1 metre around midday, then increasing to 1 to 2 metres during the afternoon.",
+     "forecast_swell1": "Southerly around 1 metre offshore.",
+     "forecast_weather": "Partly cloudy. 90% chance of showers. The chance of a thunderstorm in the early morning."
     },
     {
      "index": "2",
-     "start": "2027-01-01T00:00:00+10:00",
-     "end": "2027-01-02T00:00:00+10:00",
-     "forecast_winds": "North to northwesterly 15 to 25 knots shifting southeasterly 20 to 30 knots in the early afternoon then decreasing to 20 to 25 knots in the evening.",
-     "forecast_seas": "1 to 1.5 metres, decreasing to 1 metre around midday, then increasing to 1 to 2 metres during the afternoon.",
-     "forecast_swell1": "Southerly around 1 metre offshore.",
-     "forecast_weather": "Partly cloudy. 80% chance of showers. The chance of a thunderstorm in the morning and afternoon."
-    },
-    {
-     "index": "3",
      "start": "2027-01-02T00:00:00+10:00",
      "end": "2027-01-03T00:00:00+10:00",
-     "forecast_winds": "Southeasterly 15 to 25 knots.",
-     "forecast_seas": "1.5 to 2 metres.",
+     "forecast_winds": "Southeasterly 15 to 20 knots.",
+     "forecast_seas": "1 to 1.5 metres, increasing to 1.5 to 2 metres offshore.",
      "forecast_swell1": "Southerly around 1 metre inshore, increasing to 1 to 2 metres offshore.",
      "forecast_weather": "Mostly sunny."
     }
@@ -88,5 +70,5 @@
   }
  },
  "warning_active": false,
- "fetched_at": "2026-12-31T00:42:35+10:00"
+ "fetched_at": "2026-12-31T09:35:50+10:00"
 }
